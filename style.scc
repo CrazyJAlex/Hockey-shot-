@@ -1,18 +1,9 @@
-body{
-    margin:0;
-    background:#1f7a2e;
-    color:white;
-    text-align:center;
-    font-family:Arial;
+createLevel();
+
+function gameLoop() {
+    update();
+    draw();
+    requestAnimationFrame(gameLoop);
 }
 
-canvas{
-    background:#dff5ff;
-    border:4px solid black;
-    display:block;
-    margin:auto;
-}
-
-#ui{
-    padding:10px;
-}
+gameLoop();
